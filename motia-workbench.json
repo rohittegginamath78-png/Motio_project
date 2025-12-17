@@ -1,0 +1,100 @@
+[
+  {
+    "id": "basic-tutorial",
+    "config": {
+      "src/petstore/state-audit-cron.step.ts": {
+        "x": -175,
+        "y": 219,
+        "sourceHandlePosition": "right"
+      },
+      "src/petstore/process-food-order.step.ts": {
+        "x": 144,
+        "y": 17,
+        "sourceHandlePosition": "bottom"
+      },
+      "src/petstore/notification.step.ts": {
+        "x": 331,
+        "y": 261,
+        "sourceHandlePosition": "bottom"
+      },
+      "src/petstore/api.step.ts": {
+        "x": -175,
+        "y": 3,
+        "sourceHandlePosition": "right"
+      }
+    }
+  },
+  {
+    "id": "hiring-pipeline",
+    "config": {
+      "src\\workflows\\resume-processing\\parse-resume.step.ts": {
+        "x": 350,
+        "y": 233
+      },
+      "src\\workflows\\resume-processing\\notify-resume-processed.step.ts": {
+        "x": 1050,
+        "y": 233
+      },
+      "src\\workflows\\resume-processing\\extract-skills.step.ts": {
+        "x": 700,
+        "y": 233
+      },
+      "src\\workflows\\report\\generate-report.step.ts": {
+        "x": 700,
+        "y": 500
+      },
+      "src\\workflows\\notification\\send-recruiter-notification.step.ts": {
+        "x": 1050,
+        "y": 422
+      },
+      "src\\workflows\\notification\\send-candidate-notification.step.ts": {
+        "x": 1050,
+        "y": 577
+      },
+      "src\\workflows\\notification\\log-notification.step.ts": {
+        "x": 1400,
+        "y": 510
+      },
+      "src\\workflows\\interview\\log-questions-ready.step.ts": {
+        "x": 723,
+        "y": 1342
+      },
+      "src\\workflows\\interview\\generate-questions.step.ts": {
+        "x": 350,
+        "y": 1332
+      },
+      "src\\workflows\\interview\\evaluate-answer.step.ts": {
+        "x": 388,
+        "y": 510
+      },
+      "src\\cron\\stale-applications-cleanup.step.ts": {
+        "x": 29,
+        "y": 0
+      },
+      "src\\api\\submit-answer.step.ts": {
+        "x": 0,
+        "y": 466
+      },
+      "src\\api\\start-interview.step.ts": {
+        "x": 0,
+        "y": 1298
+      },
+      "src\\api\\list-candidates.step.ts": {
+        "x": 56,
+        "y": 689
+      },
+      "src\\api\\get-logs.step.ts": {
+        "x": 1,
+        "y": 892
+      },
+      "src\\api\\get-candidate.step.ts": {
+        "x": 22,
+        "y": 1095
+      },
+      "src\\api\\apply.step.ts": {
+        "x": 0,
+        "y": 199
+      }
+    }
+  }
+]
